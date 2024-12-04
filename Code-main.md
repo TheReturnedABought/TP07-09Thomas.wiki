@@ -2,6 +2,7 @@
 ##  __init__(self, num=0, den=1)
 * PRE: den != 0
 * POST: Initializes the fraction in its reduced form, ensuring the denominator is positive.
+* RAISE: ValueError if den == 0.
 ##  numerator(self)
 * PRE: None
 * POST: Returns the numerator of the fraction.
@@ -29,6 +30,7 @@
 ##  __pow__(self, other)
 * PRE: other is an integer.
 * POST: Returns a new Fraction representing the fraction raised to the given power. For negative powers, the fraction is inverted.
+* RAISE: ZeroDivisionError if other.numerator == 0.""" 
 ##  __eq__(self, other)
 * PRE: other is a Fraction instance.
 * POST: Returns True if the two fractions are equal, False otherwise.
